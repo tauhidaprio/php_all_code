@@ -30,4 +30,4 @@ Import the database SQL file.
 Configure the database connection in config.php.
 Open the project in your browser.
 Author
-Tauhida Prio
+tauhida prio
